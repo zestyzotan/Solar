@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Solar Fénymérő</string>
+
+    <string name="tab_live">Pillanatnyi</string>
+    <string name="tab_measure">Mérés</string>
+    <string name="tab_history">Előzmények</string>
+
+    <string name="lux_unit">lx</string>
+    <string name="no_sensor">Ezen a készüléken nincs környezeti fényérzékelő, ezért nem lehet fényt mérni.</string>
+    <string name="sensor_hint">A fényérzékelő általában a kijelző tetején, az előlapi kamera mellett van. Ne takard el.</string>
+    <string name="waiting_for_sensor">Várakozás az érzékelőre…</string>
+
+    <string name="live_title">Pillanatnyi fény</string>
+    <string name="live_chart_label">Utolsó %1$d másodperc</string>
+    <string name="session_min">Min</string>
+    <string name="session_max">Max</string>
+    <string name="reset">Nullázás</string>
+
+    <string name="measure_title">Mérés mentése</string>
+    <string name="place_name">Hely neve</string>
+    <string name="place_name_hint">pl. nappali ablak</string>
+    <string name="note">Megjegyzés (nem kötelező)</string>
+    <string name="start_measurement">Mérés és mentés</string>
+    <string name="measuring">Mérés… %1$d mp</string>
+    <string name="measure_explanation">Tartsd mozdulatlanul a telefont, kijelzővel felfelé. Az app %1$d másodpercig mintavételez, és az átlagot, minimumot és maximumot menti.</string>
+    <string name="saved">Mentve: %1$s – %2$s lx</string>
+    <string name="place_required">Előbb add meg a hely nevét</string>
+    <string name="recent_places">Korábbi helyek</string>
+
+    <string name="history_title">Mentett mérések</string>
+    <string name="history_empty">Még nincs mérés. A Mérés fülön menthetsz egyet.</string>
+    <string name="avg_min_max">átl. %1$s · min %2$s · max %3$s lx</string>
+    <string name="measurements_count">%1$d mérés · átl. %2$s lx</string>
+    <string name="delete">Törlés</string>
+    <string name="delete_confirm_title">Törlöd a mérést?</string>
+    <string name="delete_confirm_text">%1$s, %2$s</string>
+    <string name="cancel">Mégse</string>
+
+    <string name="level_dark">Sötét</string>
+    <string name="level_dim">Félhomály</string>
+    <string name="level_indoor">Beltéri világítás</string>
+    <string name="level_bright_indoor">Világos beltér / borús idő</string>
+    <string name="level_daylight">Nappali fény</string>
+    <string name="level_sunlight">Közvetlen napfény</string>
+</resources>

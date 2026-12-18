@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Solar Light Meter</string>
+
+    <string name="tab_live">Live</string>
+    <string name="tab_measure">Measure</string>
+    <string name="tab_history">History</string>
+
+    <string name="lux_unit">lx</string>
+    <string name="no_sensor">This device has no ambient light sensor, so light cannot be measured.</string>
+    <string name="sensor_hint">The light sensor is usually at the top of the screen, next to the front camera. Do not cover it.</string>
+    <string name="waiting_for_sensor">Waiting for sensor…</string>
+
+    <string name="live_title">Current light</string>
+    <string name="live_chart_label">Last %1$d seconds</string>
+    <string name="session_min">Min</string>
+    <string name="session_max">Max</string>
+    <string name="reset">Reset</string>
+
+    <string name="measure_title">Save a measurement</string>
+    <string name="place_name">Place name</string>
+    <string name="place_name_hint">e.g. living room window</string>
+    <string name="note">Note (optional)</string>
+    <string name="start_measurement">Measure and save</string>
+    <string name="measuring">Measuring… %1$d s</string>
+    <string name="measure_explanation">Hold the phone still with the screen facing up. The app samples the sensor for %1$d seconds and saves the average, minimum and maximum.</string>
+    <string name="saved">Saved: %1$s – %2$s lx</string>
+    <string name="place_required">Enter a place name first</string>
+    <string name="recent_places">Recent places</string>
+
+    <string name="history_title">Saved measurements</string>
+    <string name="history_empty">No measurements yet. Save one on the Measure tab.</string>
+    <string name="avg_min_max">avg %1$s · min %2$s · max %3$s lx</string>
+    <string name="measurements_count">%1$d measurements · avg %2$s lx</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm_title">Delete measurement?</string>
+    <string name="delete_confirm_text">%1$s, %2$s</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="level_dark">Dark</string>
+    <string name="level_dim">Dim</string>
+    <string name="level_indoor">Indoor lighting</string>
+    <string name="level_bright_indoor">Bright indoor / overcast</string>
+    <string name="level_daylight">Daylight</string>
+    <string name="level_sunlight">Direct sunlight</string>
+</resources>
